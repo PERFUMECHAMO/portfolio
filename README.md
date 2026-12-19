@@ -1,4 +1,4 @@
-# 海鮮こねこ丼 VIDEO PORTFOLIO
+# CHAMO VIDEO PORTFOLIO
 
 GitHub Pages用の静的ポートフォリオテンプレートです。
 
