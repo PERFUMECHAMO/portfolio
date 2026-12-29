@@ -169,7 +169,7 @@ CM全体の構成から、画面デザイン、演出の考案まで一貫して
     period: "2週間"
   },
 {
-  title: "「Foxy Dumplings」プロモーション映像,
+  title: "「Foxy Dumplings」プロモーション映像",
   video: "assets/video/Foxy_CM.mp4",
   youtube: "https://youtu.be/ZozcPS7ZnQY",
   type: ["CM"],
