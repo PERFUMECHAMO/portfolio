@@ -153,6 +153,38 @@ const works = [
   period: "3週間"
 },
 {
+  title: "「OKUMONO」CM作ってみた/新島らんぷ様",
+  video: "assets/video/OKUMONO.mp4",
+  youtube: "https://youtu.be/ih9XDnzQMq4",
+  type: ["CM"],
+  mood: ["かわいい", "ポップ"],
+  style: ["2D"],
+  plan: "その他プラン",
+  year: "2026",
+  tags: ["CM", "かわいい", "ポップ", "2D","その他プラン","2026"],
+  description: `新島NOKO様の「CM作ってみた」企画。
+イラスト素材サイト「OKUMONO」様のCMということで、実際にOKUMONO様で配布されている素材のみを使用して映像を制作いたしました。
+CM全体の構成から、画面デザイン、演出の考案まで一貫して担当しております。`,
+    price: "30,000円",
+    period: "2週間"
+  },
+{
+  title: "「OKUMONO」CM作ってみた/新島らんぷ様",
+  video: "assets/video/Foxy_CM.mp4",
+  youtube: "https://youtu.be/XJLatn0lAB8",
+  type: ["CM"],
+  mood: ["かわいい", "ポップ"],
+  style: ["2D"],
+  plan: "その他プラン",
+  year: "2026",
+  tags: ["CM", "かわいい", "ポップ", "2D","その他プラン","2026"],
+  description: `新島NOKO様の「CM作ってみた」企画。
+イラスト素材サイト「OKUMONO」様のCMということで、実際にOKUMONO様で配布されている素材のみを使用して映像を制作いたしました。
+CM全体の構成から、画面デザイン、演出の考案まで一貫して担当しております。`,
+    price: "30,000円",
+    period: "2週間"
+},
+{
   title: "IRIS OUT/新島らんぷ様",
   video: "assets/video/IRISOUT-ranpu.mp4",
   youtube: "https://youtu.be/AY97HPjloQ8",
